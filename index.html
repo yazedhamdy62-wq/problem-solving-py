@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Python Practice</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><button id="menu" aria-label="Files">☰</button><b>Python Practice</b><button id="theme">Light mode</button></header>
+<main>
+  <nav id="files"></nav>
+  <section id="work">
+    <div class="tab" id="tab"></div>
+    <div class="task"><h1 id="title"></h1><p id="question"></p></div>
+    <div class="editor"><pre id="lines">1</pre><textarea id="code" spellcheck="false" autocapitalize="off" wrap="off" aria-label="Your code"></textarea></div>
+    <div class="actions">
+      <button id="check" class="primary">Check answer</button>
+      <button id="run">Run</button>
+      <button id="show">Show solution</button>
+      <button id="next">Next question</button>
+    </div>
+    <div class="terminal" aria-live="polite"><div class="label">Terminal</div><div id="out"></div></div>
+  </section>
+</main>
+<footer><span id="status">Loading Python…</span><span id="score"></span></footer>
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
